@@ -1,0 +1,309 @@
+{
+	"_type": "Project",
+	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"name": "Untitled",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "Model",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "AAAAAAFF+qBtyKM79qY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Main",
+					"defaultDiagram": true
+				}
+			]
+		},
+		{
+			"_type": "UMLStateMachine",
+			"_id": "AAAAAAGhnSUw8p060dk=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "StateMachine1",
+			"ownedElements": [
+				{
+					"_type": "UMLStatechartDiagram",
+					"_id": "AAAAAAGhnSUw8p08V2g=",
+					"_parent": {
+						"$ref": "AAAAAAGhnSUw8p060dk="
+					},
+					"name": "StatechartDiagram1",
+					"ownedViews": [
+						{
+							"_type": "UMLFrameView",
+							"_id": "AAAAAAGhnVHdtKCG/Z8=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p08V2g="
+							},
+							"subViews": [
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGhnVHdtKCHmKk=",
+									"_parent": {
+										"$ref": "AAAAAAGhnVHdtKCG/Z8="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 51,
+									"top": 109,
+									"height": 13
+								},
+								{
+									"_type": "LabelView",
+									"_id": "AAAAAAGhnVHdtKCIN3g=",
+									"_parent": {
+										"$ref": "AAAAAAGhnVHdtKCG/Z8="
+									},
+									"font": "Arial;13;1",
+									"parentStyle": true,
+									"left": 45,
+									"top": 109,
+									"height": 13
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 40,
+							"top": 104,
+							"width": 1120,
+							"height": 576,
+							"nameLabel": {
+								"$ref": "AAAAAAGhnVHdtKCHmKk="
+							},
+							"frameTypeLabel": {
+								"$ref": "AAAAAAGhnVHdtKCIN3g="
+							}
+						}
+					]
+				}
+			],
+			"regions": [
+				{
+					"_type": "UMLRegion",
+					"_id": "AAAAAAGhnSUw8p07sOM=",
+					"_parent": {
+						"$ref": "AAAAAAGhnSUw8p060dk="
+					},
+					"vertices": [
+						{
+							"_type": "UMLPseudostate",
+							"_id": "AAAAAAGhnSXleJ1B86A=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"kind": "initial"
+						},
+						{
+							"_type": "UMLState",
+							"_id": "AAAAAAGhnSX8pp1SG0E=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"name": "Booked Added",
+							"doActivities": [
+								{
+									"_type": "UMLStateMachine",
+									"_id": "AAAAAAGhnUeU3Z+2+2k=",
+									"_parent": {
+										"$ref": "AAAAAAGhnSX8pp1SG0E="
+									},
+									"name": "addbook"
+								}
+							]
+						},
+						{
+							"_type": "UMLState",
+							"_id": "AAAAAAGhnSaZLJ2MGTU=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"name": "Available",
+							"doActivities": [
+								{
+									"_type": "UMLActivity",
+									"_id": "AAAAAAGhnUylTqAGbhE=",
+									"_parent": {
+										"$ref": "AAAAAAGhnSaZLJ2MGTU="
+									},
+									"name": "allowBorrow"
+								}
+							]
+						},
+						{
+							"_type": "UMLState",
+							"_id": "AAAAAAGhnSdk0p3Jk68=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"name": "Issued"
+						},
+						{
+							"_type": "UMLState",
+							"_id": "AAAAAAGhnUcifZ9dw1w=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"name": "State1"
+						},
+						{
+							"_type": "UMLState",
+							"_id": "AAAAAAGhnU00IaAP4RU=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"name": "State2",
+							"entryActivities": [
+								{
+									"_type": "UMLOpaqueBehavior",
+									"_id": "AAAAAAGhnU1Aq6A0wZA=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU00IaAP4RU="
+									},
+									"name": "EntryActivity1"
+								},
+								{
+									"_type": "UMLActivity",
+									"_id": "AAAAAAGhnU1ZqqA7phg=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU00IaAP4RU="
+									},
+									"name": "EntryActivity2"
+								}
+							],
+							"doActivities": [
+								{
+									"_type": "UMLOpaqueBehavior",
+									"_id": "AAAAAAGhnU1y3aBBsb0=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU00IaAP4RU="
+									},
+									"name": "DoActivity1"
+								},
+								{
+									"_type": "UMLStateMachine",
+									"_id": "AAAAAAGhnU2cCKBHd7g=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU00IaAP4RU="
+									},
+									"name": "DoActivity2"
+								}
+							]
+						}
+					],
+					"transitions": [
+						{
+							"_type": "UMLTransition",
+							"_id": "AAAAAAGhnSZXo5157xI=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"source": {
+								"$ref": "AAAAAAGhnSXleJ1B86A="
+							},
+							"target": {
+								"$ref": "AAAAAAGhnSX8pp1SG0E="
+							}
+						},
+						{
+							"_type": "UMLTransition",
+							"_id": "AAAAAAGhnSbuHp20u5Y=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"source": {
+								"$ref": "AAAAAAGhnSX8pp1SG0E="
+							},
+							"target": {
+								"$ref": "AAAAAAGhnSaZLJ2MGTU="
+							},
+							"triggers": [
+								{
+									"_type": "UMLEvent",
+									"_id": "AAAAAAGhnScNfZ3GFG4=",
+									"_parent": {
+										"$ref": "AAAAAAGhnSbuHp20u5Y="
+									},
+									"name": "setAvailable"
+								}
+							],
+							"effects": [
+								{
+									"_type": "UMLActivity",
+									"_id": "AAAAAAGhnUt+pJ/3upk=",
+									"_parent": {
+										"$ref": "AAAAAAGhnSbuHp20u5Y="
+									},
+									"name": "UpdateStatus"
+								}
+							]
+						},
+						{
+							"_type": "UMLTransition",
+							"_id": "AAAAAAGhnSezHZ3wXK4=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"source": {
+								"$ref": "AAAAAAGhnSaZLJ2MGTU="
+							},
+							"target": {
+								"$ref": "AAAAAAGhnSdk0p3Jk68="
+							},
+							"triggers": [
+								{
+									"_type": "UMLEvent",
+									"_id": "AAAAAAGhnSfZJ54C1BQ=",
+									"_parent": {
+										"$ref": "AAAAAAGhnSezHZ3wXK4="
+									},
+									"name": "IssueBook"
+								}
+							]
+						},
+						{
+							"_type": "UMLTransition",
+							"_id": "AAAAAAGhnU27rqBNmYs=",
+							"_parent": {
+								"$ref": "AAAAAAGhnSUw8p07sOM="
+							},
+							"source": {
+								"$ref": "AAAAAAGhnU00IaAP4RU="
+							},
+							"target": {
+								"$ref": "AAAAAAGhnU00IaAP4RU="
+							},
+							"triggers": [
+								{
+									"_type": "UMLEvent",
+									"_id": "AAAAAAGhnU3EdaBeiwI=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU27rqBNmYs="
+									},
+									"name": "Event1"
+								},
+								{
+									"_type": "UMLEvent",
+									"_id": "AAAAAAGhnU3QIaBha0A=",
+									"_parent": {
+										"$ref": "AAAAAAGhnU27rqBNmYs="
+									},
+									"name": "Event2"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"documentVersion": 1
+}
